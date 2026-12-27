@@ -1,7 +1,3 @@
-# COVID-19 Data Exploration with SQL
-
-A SQL project using COVID-19 data up to 30 April 2021, based on Alex the Analyst's [tutorial](https://youtu.be/qfyynHBFOsM) and adapted for PostgreSQL.
-
 # COVID-19 Data Analysis Project
 
 A team portfolio project: exploring COVID-19 data and visualizing it.
